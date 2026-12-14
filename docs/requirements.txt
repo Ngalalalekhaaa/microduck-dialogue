@@ -2,7 +2,7 @@
 # Pinned to the versions the site was authored and verified with; upper bounds
 # hold the next major out until someone rebuilds against it.
 mkdocs>=1.6.1,<2.0
-mkdocs-material>=9.7.7,<10.0
+mkdocs-material>=9.8.2,<10.0
 mkdocs-redirects>=1.2.3,<2.0
 mkdocstrings>=1.0.6,<2.0
 mkdocstrings-python>=2.0.9,<3.0
